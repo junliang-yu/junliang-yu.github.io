@@ -15,7 +15,7 @@ horizontal: false
     <p>This project addresses the limited adaptability of existing agentic recommender systems, whose functionality and architecture cannot adequately evolve in response to changing user interests and environments. It will generate new knowledge on the timeliness, effectiveness, and robustness of self-evolution in agentic recommender systems. Expected outcomes include a new paradigm that learns personalised evolution triggers, identifies causally relevant subsystems to evolve, and optimises evolution policies that are adaptive and robust to adversarial threats. By addressing this important research gap in self-evolving agentic systems, the project will strengthen Australia’s leadership in developing accurate, adaptive, and trustworthy recommender systems.
     </p>
     <div class="grant-info">
-        <p><b>ARC Discovery Project (DP)</b></p>
+        <p><b>ARC Discovery Projects</b></p>
         <p><b>2027 - 2029</b></p>
         <p><b>Chief Investigator</b></p>
     </div>
@@ -26,7 +26,7 @@ horizontal: false
         <p>This project aims to tackle the resource-consuming nature of current recommender systems by innovating data distillation methodologies for these systems. It expects to generate new knowledge in the intersection of data-centric AI and recommender systems. The expected outcomes include a novel data distillation platform that can condense large datasets into compact yet informative data summaries, reducing the resource consumption for dealing with data in recommender systems and embedding cost-efficiency. The benefits of these outcomes will reduce energy use and carbon emission, empower numerous small companies to harness big data intelligence for conducting personalized businesses with low costs, and foster new jobs in data management.
         </p>
         <div class="grant-info">
-            <p><b>ARC Discovery Early Career Researcher Award (DECRA)</b> </p>
+            <p><b>ARC Discovery Early Career Researcher Award</b> </p>
             <p><b>2025 - 2027</b></p>
             <p><b>Sole Chief Investigator</b></p>
         </div>
