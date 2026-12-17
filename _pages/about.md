@@ -34,12 +34,16 @@ His research focuses on recommender systems, data mining, trustworthy AI, and ag
   I am looking for highly motivated PhD students to join my group. I welcome students with strong backgrounds in
   computer science, data science, AI or related fields, particularly those interested in
   <strong>recommender systems, agentic AI, trustworthy AI, and LLM reasoning</strong>.
-  If you are interested, please feel free to contact me via email with your CV.
+  If you are interested, please feel free to contact me via email with your CV. Both
   <a href="https://www.griffith.edu.au/research-study/scholarships/csc-gu-phd-scholarship"
      target="_blank"
      rel="noopener noreferrer"
      style="color: #991b1b; font-weight: 700; text-decoration: none;">
-    CSC-GU PhD scholarship</a> is currently available. Please find more scholarships
+    CSC PhD scholarships</a> and <a href="https://www.griffith.edu.au/research-study/scholarships"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="color: #991b1b; font-weight: 700; text-decoration: none;">
+    ARC PhD scholarships</a> are currently available. Please find more scholarships
   <a href="https://www.griffith.edu.au/research-study/scholarships"
      target="_blank"
      rel="noopener noreferrer"
