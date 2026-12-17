@@ -33,7 +33,7 @@ His research focuses on recommender systems, data mining, trustworthy AI, and ag
 ">
   I am looking for highly motivated PhD students to join my group. I welcome students with strong backgrounds in
   computer science, data science, AI or related fields, particularly those interested in
-  <strong>recommender systems, agentic AI, trustworthy AI, and LLM reasoning</strong>.
+  <strong>recommender systems, agentic AI, and trustworthy AI</strong>.
   If you are interested, please feel free to contact me via email with your CV. <a href="https://www.griffith.edu.au/research-study/scholarships"
      target="_blank"
      rel="noopener noreferrer"
