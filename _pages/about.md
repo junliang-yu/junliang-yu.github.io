@@ -39,7 +39,7 @@ His research focuses on recommender systems, data mining, trustworthy AI, and ag
      target="_blank"
      rel="noopener noreferrer"
      style="color: #991b1b; font-weight: 700; text-decoration: none;">
-    CSC PhD scholarships</a> and <a href="https://www.griffith.edu.au/research-study/scholarships"
+    CSC PhD scholarships</a> and <a href="https://www.discoverphds.com/advice/funding/guide-to-australian-research-council-arc-phd-funding"
      target="_blank"
      rel="noopener noreferrer"
      style="color: #991b1b; font-weight: 700; text-decoration: none;">
